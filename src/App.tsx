@@ -8,7 +8,6 @@ import Contact from "./sections/Contact";
 import Hero from "./sections/Hero";
 import Impact from "./sections/Impact";
 import Journey from "./sections/Journey";
-import Candidate from "./sections/Candidate";
 import Lens from "./sections/Lens";
 import Playbook from "./sections/Playbook";
 import Skills from "./sections/Skills";
@@ -21,7 +20,7 @@ export default function App() {
       <Backdrop />
       <Nav />
       <main>
-        <Hero /><About /><Lens /><Impact /><CaseStudies /><Playbook /><Candidate />
+        <Hero /><About /><Lens /><Impact /><CaseStudies /><Playbook />
         <TechDNA /><Skills /><Journey /><Why /><Contact />
       </main>
       <Cursor />

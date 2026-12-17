@@ -18,7 +18,6 @@ Every push to `main` then builds and publishes the site.
 | What | Where |
 | --- | --- |
 | Contact, LinkedIn, resume link, availability | `src/data/profile.ts` |
-| Sample candidate chat | `src/data/candidateChat.ts` |
 | Section content | `src/sections/` |
 
 To add a resume, put the PDF in `public/` and set `resumeUrl` to `./<filename>.pdf`.
