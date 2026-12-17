@@ -22,3 +22,7 @@ Every push to `main` then builds and publishes the site.
 | Section content | `src/sections/` |
 
 To add a resume, put the PDF in `public/` and set `resumeUrl` to `./<filename>.pdf`.
+
+## Photo
+
+Add it as `src/assets/profile.jpg` (or `.jpeg`, `.png`, `.webp`), commit and push. The badge picks it up automatically; until then it shows initials.
